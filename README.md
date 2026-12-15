@@ -224,14 +224,6 @@ TechFinder/
 - [ ] Firefox (MV3) compatibility
 - [ ] More fingerprint categories and community-contributed rules
 
-## 🤝 Contributing
-
-Issues and PRs are welcome! Ideas: new fingerprints, detection accuracy improvements, UI polish, docs.
-
-1. Fork the repo
-2. Create a branch: `git checkout -b feat/my-improvement`
-3. Commit your changes and open a pull request
-
 ## 👤 Author
 
 **Adnan** — [@Adnan7156](https://github.com/Adnan7156)
