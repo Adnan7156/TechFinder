@@ -232,10 +232,6 @@ Issues and PRs are welcome! Ideas: new fingerprints, detection accuracy improvem
 2. Create a branch: `git checkout -b feat/my-improvement`
 3. Commit your changes and open a pull request
 
-## 📄 License
-
-No license file has been added yet — until one is, all rights are reserved by the author. (Suggestion: add an [MIT LICENSE](https://choosealicense.com/licenses/mit/) if you want others to freely use and contribute.)
-
 ## 👤 Author
 
 **Adnan** — [@Adnan7156](https://github.com/Adnan7156)
